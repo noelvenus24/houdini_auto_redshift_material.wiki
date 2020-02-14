@@ -1,4 +1,3 @@
-# Houdini Auto-Create Redshift material
 目前設計供夢想動畫公司內部流程使用
 
 
